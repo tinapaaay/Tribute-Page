@@ -2,6 +2,8 @@
 
 An editorial-style tribute page about Norman Borlaug, the agricultural scientist whose work helped improve food production and reduce hunger worldwide.
 
+**Live site:** [https://tinapaaay.github.io/Tribute-Page/](https://tinapaaay.github.io/Tribute-Page/)
+
 Instead of using a typical card layout, this project uses a magazine-inspired visual direction with a large image hero, elegant typography, a quotation section, and a timeline.
 
 ## Features
